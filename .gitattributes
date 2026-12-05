@@ -2,3 +2,5 @@
 gradlew text eol=lf
 *.bat text eol=crlf
 *.jar binary
+alanna text eol=lf
+tools/alanna/bin/alanna text eol=lf

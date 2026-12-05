@@ -1,5 +1,13 @@
-# Compose test project
+# Compose test project: tool check
 
-A small Jetpack Compose project used in a user test.
+This branch only adds the Alanna CLI, so you can check before the session that it runs on your machine.
 
-Clone it, open it in Android Studio, let Gradle sync and build once (**Build → Make Project**). Stay on `main` until the session. The tasks are on other branches and are handed out during the session.
+In Android Studio's terminal, in the project root:
+
+```sh
+./alanna --version
+```
+
+You should see `alanna version 0.2.1`. Then go back with `git checkout main`.
+
+If it does not work, see the troubleshooting section in the preparation message you received.
